@@ -1,5 +1,42 @@
 ---
-title: "CV"
+title: "経歴"
+lang: ja
 ---
 
-Under construction.
+## Education
+
+- **2025年4月 – 2028年3月（修了見込み）**\
+  東北大学大学院 情報科学研究科 システム情報科学専攻 博士課程後期
+- **2023年4月 – 2025年3月**\
+  東北大学大学院 情報科学研究科 システム情報科学専攻 博士課程前期（修了）
+- **2019年3月 – 2023年3月**\
+  東北学院大学 教養学部 情報科学科（卒業）
+
+## Teaching Experience
+
+- **Teaching Fellow（TF）｜2025・2026年度 前期・後期**\
+  多文化間コミュニケーション／AI・XRで拓くグローバル・コミュニケーション
+- **Teaching Assistant（TA）｜2024年度 前期・後期**\
+  多文化間コミュニケーション／AI・XRで拓くグローバル・コミュニケーション
+- **Teaching Assistant（TA）｜2023年度 後期**\
+  学生実験A（信号サンプリング）
+
+## Other Academic Activities
+
+- **Student Volunteer（SV）**｜[ACM VRST 2026](https://vrst.acm.org/vrst2026/)
+
+- **Participant**｜[UBISS 2025](https://ubicomp.oulu.fi/ubiss2025)\
+  [Workshop C: Rapid Prototyping for XR: Creating XR Applications at the Speed of Thought](https://ubicomp.oulu.fi/ubiss2025/workshops-instructors#WC)
+
+- **学生委員**｜[CHI 2025 シンポジウム](https://sigchi.jp/symposium/chi2025_symposium/)
+
+## Honors and Awards
+
+- 東北学院大学 優秀論文賞
+- 東北学院大学 優等生（2019年度、2021年度）
+
+## Certifications
+
+- ITパスポート
+- 基本情報技術者試験
+- 応用情報技術者試験

@@ -1,5 +1,40 @@
 ---
 title: "CV"
+lang: en
 ---
 
-Under construction.
+## Education
+
+- **April 2025 – March 2028 (expected)**\
+  Doctoral Program, Department of System Information Sciences, Graduate School of Information Sciences, Tohoku University
+- **April 2023 – March 2025**\
+  Master's Program, Department of System Information Sciences, Graduate School of Information Sciences, Tohoku University
+- **March 2019 – March 2023**\
+  Undergraduate studies, Department of Information Science, Faculty of Liberal Arts, Tohoku Gakuin University
+
+## Teaching Experience
+
+- **Teaching Fellow (TF) | Spring and Fall, 2025 and 2026**\
+  Multicultural Communication / Global Communication through AI and XR
+- **Teaching Assistant (TA) | Spring and Fall, 2024**\
+  Multicultural Communication / Global Communication through AI and XR
+- **Teaching Assistant (TA) | Fall 2023**\
+  Student Laboratory A (Signal Sampling)
+
+## Other Academic Activities
+
+- **Student Volunteer (SV)** | [ACM VRST 2026](https://vrst.acm.org/vrst2026/)
+- **Participant** | [UBISS 2025](https://ubicomp.oulu.fi/ubiss2025)\
+  [Workshop C: Rapid Prototyping for XR: Creating XR Applications at the Speed of Thought](https://ubicomp.oulu.fi/ubiss2025/workshops-instructors#WC)
+- **Student Committee Member** | [CHI 2025 Symposium](https://sigchi.jp/symposium/chi2025_symposium/)
+
+## Honors and Awards
+
+- Outstanding Thesis Award, Tohoku Gakuin University
+- Academic honors, Tohoku Gakuin University (2019 and 2021 academic years)
+
+## Certifications
+
+- IT Passport Examination
+- Fundamental Information Technology Engineer Examination
+- Applied Information Technology Engineer Examination

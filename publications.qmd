@@ -1,5 +1,58 @@
 ---
-title: "Publications"
+title: "業績"
+lang: ja
+toc: true
+toc-title: "目次"
 ---
 
-Under construction.
+## Journal Papers (Peer-reviewed)
+
+- [Supporting robot-arm-based peg-in-hole task using visual/haptic feedback of force applied to an end effector](https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.1808161/full)\
+  **Manato Abe**, Kazuyuki Fujita, Shota Morozumi, Kazuki Takashima, and Yoshifumi Kitamura\
+  *Frontiers in Virtual Reality*, Vol. 7, Article 1808161, 2026.
+
+## International Conference（Peer-reviewed）
+
+- [CinemaWorld: Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation](https://dl.acm.org/doi/10.1145/3830398.3830520)\
+  Keiichi Ihara, DaeHo Lee, **Manato Abe**, Hye-Young Jo, and Ryo Suzuki\
+  *ACM Symposium on User Interface Software and Technology (UIST 2026)*, 2026.
+
+- [MWCP+: A World Creation Support Tool for Virtual Exchange Education](https://dl.acm.org/doi/10.1145/3822517.3849904)\
+  **Manato Abe**, Masako Hayashi, and Yoshifumi Kitamura\
+  *ACM Symposium on Virtual Reality Software and Technology (VRST 2026)*, 2026. Poster.
+
+- [Objective Evaluation Metrics from Behavioral Logs in Metaverse-Based International Virtual Exchange: Total Movement Distance and Learners’ Self-Reported Intercultural Understanding](https://library.apsce.net/index.php/ICCE/article/view/6075)\
+  **Manato Abe**, Masako Hayashi, and Yoshifumi Kitamura\
+  *International Conference on Computers in Education (ICCE 2025)*, 2025. Poster.
+
+- [SnapSteer: A Bimanual 3D Manipulation Interface with Limitable Motion Degrees of Freedom](https://dl.acm.org/doi/10.1145/3756884.3765996)\
+  Yujian Fang, **Manato Abe**, Kazuyuki Fujita, and Yoshifumi Kitamura\
+  *ACM Symposium on Virtual Reality Software and Technology (VRST 2025)*, Article 32, 2025.
+
+- [The Benefits and Impact of Introducing a Metaverse World Creation Package in International Virtual Exchange](https://publications.immersivelrn.org/index.php/academic/article/view/344)\
+  Masako Hayashi, **Manato Abe**, and Hirokazu Hayama\
+  *International Conference of the Immersive Learning Research Network (iLRN 2025)*, pp. 186–197, 2025. Short Paper.
+
+## Domestic Conference Papers
+
+- [ルームスケール VR における IoT 機器の協調制御機能の設計と試作](https://tohoku.ipsj.or.jp/lecture/images/2022-4-1-2.pdf)\
+  **阿部 真成斗**，高橋 秀幸\
+  *情報処理学会東北支部研究報告*，Vol. 2022，2023年1月21日．
+
+## Theses
+
+- **Master's Thesis**\
+  Force Feedback Methods for Improving the Efficiency and Accuracy of Industrial Robot Arm Operation
+
+- **Undergraduate Thesis**\
+  Design and Prototyping of Coordinated Control of IoT Devices in Room-Scale VR
+
+## Other Works
+
+- [ハラショーな鷹匠](https://ivrc.net/archive/ハラショーな鷹匠2023/)\
+  王 宇卉，池田 徹志，**阿部 真成斗**，板倉 晃平，大岡 凌，滕 宇軒\
+  IVRC 2023．
+
+- [虫侵入未然防止アプリ ～BugSOK～](https://www.tohoku-gakuin.ac.jp/info/top/211223-2.html)\
+  チーム「公守（きみ まもる）くん」：**阿部 真成斗**，忌部 湧馬，工藤 智博，鈴木 晴稀，針生 有都\
+  第9回学生スマートフォンアプリコンテスト，アイディア賞，2021年．

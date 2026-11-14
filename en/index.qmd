@@ -22,9 +22,13 @@ page-layout: full
 
 Research Institute of Electrical Communication, Tohoku University
 
+[Interactive Content Design Lab](https://www.icd.riec.tohoku.ac.jp/)
+
 Human-Computer Interaction · Extended Reality · Human-Robot Interaction
 
-[GitHub](https://github.com/ManatoABE)
+## Contact
+
+[abe.manato.p3@dc.tohoku.ac.jp](mailto:abe.manato.p3@dc.tohoku.ac.jp)
 
 :::
 

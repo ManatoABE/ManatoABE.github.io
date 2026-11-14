@@ -11,7 +11,14 @@
     "href": "index.html",
     "title": "ホーム",
     "section": "",
-    "text": "Ph.D. Student | Tohoku University\nResearch Institute of Electrical Communication, Tohoku University\nHuman-Computer Interaction · Extended Reality · Human-Robot Interaction\nGitHub"
+    "text": "Ph.D. Student | Tohoku University\nResearch Institute of Electrical Communication, Tohoku University\nインタラクティブコンテンツ研究室\nHuman-Computer Interaction · Extended Reality · Human-Robot Interaction\n\n\nabe.manato.p3@dc.tohoku.ac.jp"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "ホーム",
+    "section": "",
+    "text": "abe.manato.p3@dc.tohoku.ac.jp"
   },
   {
     "objectID": "index.html#自己紹介",
@@ -39,14 +46,84 @@
     "href": "en/publications.html",
     "title": "Publications",
     "section": "",
-    "text": "Under construction."
+    "text": "Supporting robot-arm-based peg-in-hole task using visual/haptic feedback of force applied to an end effector\nManato Abe, Kazuyuki Fujita, Shota Morozumi, Kazuki Takashima, and Yoshifumi Kitamura\nFrontiers in Virtual Reality, Vol. 7, Article 1808161, 2026."
+  },
+  {
+    "objectID": "en/publications.html#journal-papers-peer-reviewed",
+    "href": "en/publications.html#journal-papers-peer-reviewed",
+    "title": "Publications",
+    "section": "",
+    "text": "Supporting robot-arm-based peg-in-hole task using visual/haptic feedback of force applied to an end effector\nManato Abe, Kazuyuki Fujita, Shota Morozumi, Kazuki Takashima, and Yoshifumi Kitamura\nFrontiers in Virtual Reality, Vol. 7, Article 1808161, 2026."
+  },
+  {
+    "objectID": "en/publications.html#international-conference-peer-reviewed",
+    "href": "en/publications.html#international-conference-peer-reviewed",
+    "title": "Publications",
+    "section": "International Conference (Peer-reviewed)",
+    "text": "International Conference (Peer-reviewed)\n\nCinemaWorld: Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation\nKeiichi Ihara, DaeHo Lee, Manato Abe, Hye-Young Jo, and Ryo Suzuki\nACM Symposium on User Interface Software and Technology (UIST 2026), 2026.\nMWCP+: A World Creation Support Tool for Virtual Exchange Education\nManato Abe, Masako Hayashi, and Yoshifumi Kitamura\nACM Symposium on Virtual Reality Software and Technology (VRST 2026), 2026. Poster.\nObjective Evaluation Metrics from Behavioral Logs in Metaverse-Based International Virtual Exchange: Total Movement Distance and Learners’ Self-Reported Intercultural Understanding\nManato Abe, Masako Hayashi, and Yoshifumi Kitamura\nInternational Conference on Computers in Education (ICCE 2025), 2025. Poster.\nSnapSteer: A Bimanual 3D Manipulation Interface with Limitable Motion Degrees of Freedom\nYujian Fang, Manato Abe, Kazuyuki Fujita, and Yoshifumi Kitamura\nACM Symposium on Virtual Reality Software and Technology (VRST 2025), Article 32, 2025.\nThe Benefits and Impact of Introducing a Metaverse World Creation Package in International Virtual Exchange\nMasako Hayashi, Manato Abe, and Hirokazu Hayama\nInternational Conference of the Immersive Learning Research Network (iLRN 2025), pp. 186–197, 2025. Short Paper."
+  },
+  {
+    "objectID": "en/publications.html#domestic-conference-papers",
+    "href": "en/publications.html#domestic-conference-papers",
+    "title": "Publications",
+    "section": "Domestic Conference Papers",
+    "text": "Domestic Conference Papers\n\nDesign and Development of Coordinated Control Function using IoT Devices for Room Scale VR\nManato Abe and Hideyuki Takahashi\nIPSJ Tohoku Branch SIG Technical Report, Vol. 2022, January 21, 2023. In Japanese."
+  },
+  {
+    "objectID": "en/publications.html#theses",
+    "href": "en/publications.html#theses",
+    "title": "Publications",
+    "section": "Theses",
+    "text": "Theses\n\nMaster’s Thesis\nForce Feedback Methods for Improving the Efficiency and Accuracy of Industrial Robot Arm Operation\nUndergraduate Thesis\nDesign and Prototyping of Coordinated Control of IoT Devices in Room-Scale VR"
+  },
+  {
+    "objectID": "en/publications.html#other-works",
+    "href": "en/publications.html#other-works",
+    "title": "Publications",
+    "section": "Other Works",
+    "text": "Other Works\n\nHarasho Falconer (ハラショーな鷹匠)\n王 宇卉, 池田 徹志, Manato Abe, 板倉 晃平, 大岡 凌, and 滕 宇軒\nIVRC 2023.\nBugSOK: An App to Keep Insects from Entering Indoors\nTeam Kimi Mamoru-kun: Manato Abe, 忌部 湧馬, 工藤 智博, 鈴木 晴稀, and 針生 有都\nIdea Award, 9th Student Smartphone App Contest, 2021."
   },
   {
     "objectID": "en/cv.html",
     "href": "en/cv.html",
     "title": "CV",
     "section": "",
-    "text": "Under construction."
+    "text": "April 2025 – March 2028 (expected)\nDoctoral Program, Department of System Information Sciences, Graduate School of Information Sciences, Tohoku University\nApril 2023 – March 2025\nMaster’s Program, Department of System Information Sciences, Graduate School of Information Sciences, Tohoku University\nMarch 2019 – March 2023\nUndergraduate studies, Department of Information Science, Faculty of Liberal Arts, Tohoku Gakuin University"
+  },
+  {
+    "objectID": "en/cv.html#education",
+    "href": "en/cv.html#education",
+    "title": "CV",
+    "section": "",
+    "text": "April 2025 – March 2028 (expected)\nDoctoral Program, Department of System Information Sciences, Graduate School of Information Sciences, Tohoku University\nApril 2023 – March 2025\nMaster’s Program, Department of System Information Sciences, Graduate School of Information Sciences, Tohoku University\nMarch 2019 – March 2023\nUndergraduate studies, Department of Information Science, Faculty of Liberal Arts, Tohoku Gakuin University"
+  },
+  {
+    "objectID": "en/cv.html#teaching-experience",
+    "href": "en/cv.html#teaching-experience",
+    "title": "CV",
+    "section": "Teaching Experience",
+    "text": "Teaching Experience\n\nTeaching Fellow (TF) | Spring and Fall, 2025 and 2026\nMulticultural Communication / Global Communication through AI and XR\nTeaching Assistant (TA) | Spring and Fall, 2024\nMulticultural Communication / Global Communication through AI and XR\nTeaching Assistant (TA) | Fall 2023\nStudent Laboratory A (Signal Sampling)"
+  },
+  {
+    "objectID": "en/cv.html#other-academic-activities",
+    "href": "en/cv.html#other-academic-activities",
+    "title": "CV",
+    "section": "Other Academic Activities",
+    "text": "Other Academic Activities\n\nStudent Volunteer (SV) | ACM VRST 2026\nParticipant | UBISS 2025\nWorkshop C: Rapid Prototyping for XR: Creating XR Applications at the Speed of Thought\nStudent Committee Member | CHI 2025 Symposium"
+  },
+  {
+    "objectID": "en/cv.html#honors-and-awards",
+    "href": "en/cv.html#honors-and-awards",
+    "title": "CV",
+    "section": "Honors and Awards",
+    "text": "Honors and Awards\n\nOutstanding Thesis Award, Tohoku Gakuin University\nAcademic honors, Tohoku Gakuin University (2019 and 2021 academic years)"
+  },
+  {
+    "objectID": "en/cv.html#certifications",
+    "href": "en/cv.html#certifications",
+    "title": "CV",
+    "section": "Certifications",
+    "text": "Certifications\n\nIT Passport Examination\nFundamental Information Technology Engineer Examination\nApplied Information Technology Engineer Examination"
   },
   {
     "objectID": "about.html",
@@ -58,16 +135,58 @@
   {
     "objectID": "cv.html",
     "href": "cv.html",
-    "title": "CV",
+    "title": "経歴",
     "section": "",
-    "text": "Under construction."
+    "text": "2025年4月 – 2028年3月（修了見込み）\n東北大学大学院 情報科学研究科 システム情報科学専攻 博士課程後期\n2023年4月 – 2025年3月\n東北大学大学院 情報科学研究科 システム情報科学専攻 博士課程前期（修了）\n2019年3月 – 2023年3月\n東北学院大学 教養学部 情報科学科（卒業）"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "経歴",
+    "section": "",
+    "text": "2025年4月 – 2028年3月（修了見込み）\n東北大学大学院 情報科学研究科 システム情報科学専攻 博士課程後期\n2023年4月 – 2025年3月\n東北大学大学院 情報科学研究科 システム情報科学専攻 博士課程前期（修了）\n2019年3月 – 2023年3月\n東北学院大学 教養学部 情報科学科（卒業）"
+  },
+  {
+    "objectID": "cv.html#teaching-experience",
+    "href": "cv.html#teaching-experience",
+    "title": "経歴",
+    "section": "Teaching Experience",
+    "text": "Teaching Experience\n\nTeaching Fellow（TF）｜2025・2026年度 前期・後期\n多文化間コミュニケーション／AI・XRで拓くグローバル・コミュニケーション\nTeaching Assistant（TA）｜2024年度 前期・後期\n多文化間コミュニケーション／AI・XRで拓くグローバル・コミュニケーション\nTeaching Assistant（TA）｜2023年度 後期\n学生実験A（信号サンプリング）"
+  },
+  {
+    "objectID": "cv.html#other-academic-activities",
+    "href": "cv.html#other-academic-activities",
+    "title": "経歴",
+    "section": "Other Academic Activities",
+    "text": "Other Academic Activities\n\nStudent Volunteer（SV）｜ACM VRST 2026\nParticipant｜UBISS 2025\nWorkshop C: Rapid Prototyping for XR: Creating XR Applications at the Speed of Thought\n学生委員｜CHI 2025 シンポジウム"
+  },
+  {
+    "objectID": "cv.html#honors-and-awards",
+    "href": "cv.html#honors-and-awards",
+    "title": "経歴",
+    "section": "Honors and Awards",
+    "text": "Honors and Awards\n\n東北学院大学 優秀論文賞\n東北学院大学 優等生（2019年度、2021年度）"
+  },
+  {
+    "objectID": "cv.html#certifications",
+    "href": "cv.html#certifications",
+    "title": "経歴",
+    "section": "Certifications",
+    "text": "Certifications\n\nITパスポート\n基本情報技術者試験\n応用情報技術者試験"
   },
   {
     "objectID": "en/index.html",
     "href": "en/index.html",
     "title": "Home",
     "section": "",
-    "text": "Ph.D. Student | Tohoku University\nResearch Institute of Electrical Communication, Tohoku University\nHuman-Computer Interaction · Extended Reality · Human-Robot Interaction\nGitHub"
+    "text": "Ph.D. Student | Tohoku University\nResearch Institute of Electrical Communication, Tohoku University\nInteractive Content Design Lab\nHuman-Computer Interaction · Extended Reality · Human-Robot Interaction\n\n\nabe.manato.p3@dc.tohoku.ac.jp"
+  },
+  {
+    "objectID": "en/index.html#contact",
+    "href": "en/index.html#contact",
+    "title": "Home",
+    "section": "",
+    "text": "abe.manato.p3@dc.tohoku.ac.jp"
   },
   {
     "objectID": "en/index.html#about-me",
@@ -100,8 +219,43 @@
   {
     "objectID": "publications.html",
     "href": "publications.html",
-    "title": "Publications",
+    "title": "業績",
     "section": "",
-    "text": "Under construction."
+    "text": "Supporting robot-arm-based peg-in-hole task using visual/haptic feedback of force applied to an end effector\nManato Abe, Kazuyuki Fujita, Shota Morozumi, Kazuki Takashima, and Yoshifumi Kitamura\nFrontiers in Virtual Reality, Vol. 7, Article 1808161, 2026."
+  },
+  {
+    "objectID": "publications.html#journal-papers-peer-reviewed",
+    "href": "publications.html#journal-papers-peer-reviewed",
+    "title": "業績",
+    "section": "",
+    "text": "Supporting robot-arm-based peg-in-hole task using visual/haptic feedback of force applied to an end effector\nManato Abe, Kazuyuki Fujita, Shota Morozumi, Kazuki Takashima, and Yoshifumi Kitamura\nFrontiers in Virtual Reality, Vol. 7, Article 1808161, 2026."
+  },
+  {
+    "objectID": "publications.html#international-conferencepeer-reviewed",
+    "href": "publications.html#international-conferencepeer-reviewed",
+    "title": "業績",
+    "section": "International Conference（Peer-reviewed）",
+    "text": "International Conference（Peer-reviewed）\n\nCinemaWorld: Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation\nKeiichi Ihara, DaeHo Lee, Manato Abe, Hye-Young Jo, and Ryo Suzuki\nACM Symposium on User Interface Software and Technology (UIST 2026), 2026.\nMWCP+: A World Creation Support Tool for Virtual Exchange Education\nManato Abe, Masako Hayashi, and Yoshifumi Kitamura\nACM Symposium on Virtual Reality Software and Technology (VRST 2026), 2026. Poster.\nObjective Evaluation Metrics from Behavioral Logs in Metaverse-Based International Virtual Exchange: Total Movement Distance and Learners’ Self-Reported Intercultural Understanding\nManato Abe, Masako Hayashi, and Yoshifumi Kitamura\nInternational Conference on Computers in Education (ICCE 2025), 2025. Poster.\nSnapSteer: A Bimanual 3D Manipulation Interface with Limitable Motion Degrees of Freedom\nYujian Fang, Manato Abe, Kazuyuki Fujita, and Yoshifumi Kitamura\nACM Symposium on Virtual Reality Software and Technology (VRST 2025), Article 32, 2025.\nThe Benefits and Impact of Introducing a Metaverse World Creation Package in International Virtual Exchange\nMasako Hayashi, Manato Abe, and Hirokazu Hayama\nInternational Conference of the Immersive Learning Research Network (iLRN 2025), pp. 186–197, 2025. Short Paper."
+  },
+  {
+    "objectID": "publications.html#domestic-conference-papers",
+    "href": "publications.html#domestic-conference-papers",
+    "title": "業績",
+    "section": "Domestic Conference Papers",
+    "text": "Domestic Conference Papers\n\nルームスケール VR における IoT 機器の協調制御機能の設計と試作\n阿部 真成斗，高橋 秀幸\n情報処理学会東北支部研究報告，Vol. 2022，2023年1月21日．"
+  },
+  {
+    "objectID": "publications.html#theses",
+    "href": "publications.html#theses",
+    "title": "業績",
+    "section": "Theses",
+    "text": "Theses\n\nMaster’s Thesis\nForce Feedback Methods for Improving the Efficiency and Accuracy of Industrial Robot Arm Operation\nUndergraduate Thesis\nDesign and Prototyping of Coordinated Control of IoT Devices in Room-Scale VR"
+  },
+  {
+    "objectID": "publications.html#other-works",
+    "href": "publications.html#other-works",
+    "title": "業績",
+    "section": "Other Works",
+    "text": "Other Works\n\nハラショーな鷹匠\n王 宇卉，池田 徹志，阿部 真成斗，板倉 晃平，大岡 凌，滕 宇軒\nIVRC 2023．\n虫侵入未然防止アプリ ～BugSOK～\nチーム「公守（きみ まもる）くん」：阿部 真成斗，忌部 湧馬，工藤 智博，鈴木 晴稀，針生 有都\n第9回学生スマートフォンアプリコンテスト，アイディア賞，2021年．"
   }
 ]
