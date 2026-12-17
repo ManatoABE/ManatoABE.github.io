@@ -32,6 +32,7 @@ lang: ja
 
 ## Honors and Awards
 
+- ACM VRST 2026 Best Student Volunteer
 - 東北学院大学 優秀論文賞
 - 東北学院大学 優等生（2019年度、2021年度）
 

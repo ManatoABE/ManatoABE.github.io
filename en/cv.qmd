@@ -30,6 +30,7 @@ lang: en
 
 ## Honors and Awards
 
+- Best Student Volunteer, ACM VRST 2026
 - Outstanding Thesis Award, Tohoku Gakuin University
 - Academic honors, Tohoku Gakuin University (2019 and 2021 academic years)
 
