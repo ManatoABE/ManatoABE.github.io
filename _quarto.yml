@@ -9,27 +9,13 @@ project:
 website:
   search: false
   title: "Manato Abe"
-  navbar:
-    background: light
-    left:
-      - href: index.qmd
-        text: ホーム
-      - href: research.qmd
-        text: 研究
-      - href: publications.qmd
-        text: 業績
-      - href: cv.qmd
-        text: 経歴
-    right:
-      - text: "日本語"
-        href: index.qmd
-      - text: "English"
-        href: en/index.qmd
 
 format:
   html:
     theme: cosmo
     toc: false
+    anchor-sections: false
+    title-block: false
     css: styles.css
     include-after-body:
       - text: |

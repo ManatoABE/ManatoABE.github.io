@@ -1,50 +1,44 @@
-
 ---
-title: "Home"
+pagetitle: "Manato Abe | Tohoku University"
 lang: en
-title-block-banner: false
-page-layout: full
 ---
 
-::: {.profile-container}
+```{=html}
+<header class="top"><nav aria-label="Main">
+<a class="brand" href="#about">Manato Abe<span>.</span></a>
+<div class="tabs"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#cv">CV</a><a href="#honors-and-awards">Awards / Certifications</a><a href="#contact">Contact</a></div>
+<a class="switch" href="../" hreflang="ja">日本語 ↗</a>
+</nav></header>
+```
 
-::: {.profile-image}
+::: {#about .hero}
 
-![](../images/profile.jpg)
+::: {.bio}
 
-:::
+[Ph.D. Student / Tohoku University]{.role}
 
-::: {.profile-info}
+# Manato Abe [阿部 真成斗]{.alias}
 
-# Manato Abe
-
-**Ph.D. Student | Tohoku University**
-
-Research Institute of Electrical Communication, Tohoku University
-
+Research Institute of Electrical Communication, Tohoku University\
 [Interactive Content Design Lab](https://www.icd.riec.tohoku.ac.jp/)
 
-Human-Computer Interaction · Extended Reality · Human-Robot Interaction
+My research focuses on Human-Computer Interaction (HCI), Extended Reality (XR), and Human-Robot Interaction (HRI). I am particularly interested in XR user interfaces for social VR and robot operation, as well as how physical and virtual environments can work together.
 
-## Contact
+[ Research ↓](#research){.action} [ Contact ↗](#contact){.plain}
 
-[abe.manato.p3@dc.tohoku.ac.jp](mailto:abe.manato.p3@dc.tohoku.ac.jp)
+:::
+
+::: {.portrait}
+
+![](../images/profile.jpg){alt="Manato Abe"}
 
 :::
 
 :::
 
-::: {.home-content}
+## Research {#research}
 
-## About Me
-
-I am a Ph.D. student at Tohoku University, Japan.
-
-My research focuses on Human-Computer Interaction (HCI), Extended Reality (XR), and Human-Robot Interaction (HRI).
-
-I am particularly interested in developing intuitive interfaces that support precise manipulation tasks in virtual and robotic environments.
-
-## Research Interests
+::: {.interests}
 
 - Human-Computer Interaction (HCI)
 - Virtual Reality (VR) / Augmented Reality (AR)
@@ -52,21 +46,21 @@ I am particularly interested in developing intuitive interfaces that support pre
 - 3D User Interfaces
 - Haptic Feedback
 
-## Selected Research
+:::
 
 ::: {.research-list}
 
 ::: {.research-card}
 
-![](../images/research/robot.jpg){.research-thumbnail}
+![Robot manipulation](../images/research/robot.jpg){.research-thumbnail}
 
 ::: {.research-card-content}
 
-### Visual and Haptic Feedback for Robot Manipulation
+### Force Feedback Methods for Robot Manipulation
 
 Supporting precise robot-arm manipulation through force-based visual and haptic feedback.
 
-[Paper](https://doi.org/10.3389/frvir.2026.1808161)
+[Force Feedback ↗](https://doi.org/10.3389/frvir.2026.1808161)
 
 :::
 
@@ -74,7 +68,7 @@ Supporting precise robot-arm manipulation through force-based visual and haptic 
 
 ::: {.research-card}
 
-![](../images/research/manipulation.jpg){.research-thumbnail}
+![3D manipulation](../images/research/manipulation.jpg){.research-thumbnail}
 
 ::: {.research-card-content}
 
@@ -82,13 +76,15 @@ Supporting precise robot-arm manipulation through force-based visual and haptic 
 
 Exploring interaction techniques for accurate and intuitive 3D object manipulation.
 
+[SnapSteer ↗](https://dl.acm.org/doi/10.1145/3756884.3765996)
+
 :::
 
 :::
 
 ::: {.research-card}
 
-![](../images/research/education.jpg){.research-thumbnail}
+![VR education](../images/research/education.jpg){.research-thumbnail}
 
 ::: {.research-card-content}
 
@@ -96,7 +92,7 @@ Exploring interaction techniques for accurate and intuitive 3D object manipulati
 
 Supporting interactive VR world creation for international virtual exchange education.
 
-[Paper](https://library.apsce.net/index.php/ICCE/article/view/6075)
+[MWCP ↗](https://publications.immersivelrn.org/academic/article/view/344) · [MWCP+ ↗](https://ieeexplore.ieee.org/document/10260863) · [Behavioral Logging ↗](https://library.apsce.net/index.php/ICCE/article/view/6075)
 
 :::
 
@@ -105,3 +101,104 @@ Supporting interactive VR world creation for international virtual exchange educ
 :::
 
 :::
+
+## Publications {#publications}
+
+### Journal Papers (Peer-reviewed)
+
+- [Supporting robot-arm-based peg-in-hole task using visual/haptic feedback of force applied to an end effector](https://www.frontiersin.org/journals/virtual-reality/articles/10.3389/frvir.2026.1808161/full)\
+  **Manato Abe**, Kazuyuki Fujita, Shota Morozumi, Kazuki Takashima, and Yoshifumi Kitamura\
+  *Frontiers in Virtual Reality*, Vol. 7, Article 1808161, 2026.
+
+### International Conference (Peer-reviewed)
+
+- [CinemaWorld: Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation](https://dl.acm.org/doi/10.1145/3830398.3830520)\
+  Keiichi Ihara, DaeHo Lee, **Manato Abe**, Hye-Young Jo, and Ryo Suzuki\
+  *ACM Symposium on User Interface Software and Technology (UIST 2026)*, 2026.
+
+- [MWCP+: A World Creation Support Tool for Virtual Exchange Education](https://dl.acm.org/doi/10.1145/3822517.3849904)\
+  **Manato Abe**, Masako Hayashi, and Yoshifumi Kitamura\
+  *ACM Symposium on Virtual Reality Software and Technology (VRST 2026)*, 2026. Poster.
+
+- [Objective Evaluation Metrics from Behavioral Logs in Metaverse-Based International Virtual Exchange: Total Movement Distance and Learners’ Self-Reported Intercultural Understanding](https://library.apsce.net/index.php/ICCE/article/view/6075)\
+  **Manato Abe**, Masako Hayashi, and Yoshifumi Kitamura\
+  *International Conference on Computers in Education (ICCE 2025)*, 2025. Poster.
+
+- [SnapSteer: A Bimanual 3D Manipulation Interface with Limitable Motion Degrees of Freedom](https://dl.acm.org/doi/10.1145/3756884.3765996)\
+  Yujian Fang, **Manato Abe**, Kazuyuki Fujita, and Yoshifumi Kitamura\
+  *ACM Symposium on Virtual Reality Software and Technology (VRST 2025)*, Article 32, 2025.
+
+- [The Benefits and Impact of Introducing a Metaverse World Creation Package in International Virtual Exchange](https://publications.immersivelrn.org/index.php/academic/article/view/344)\
+  Masako Hayashi, **Manato Abe**, and Hirokazu Hayama\
+  *International Conference of the Immersive Learning Research Network (iLRN 2025)*, pp. 186–197, 2025. Short Paper.
+
+### Domestic Conference Papers
+
+- [Design and Development of Coordinated Control Function using IoT Devices for Room Scale VR](https://tohoku.ipsj.or.jp/lecture/images/2022-4-1-2.pdf)\
+  **Manato Abe** and Hideyuki Takahashi\
+  *IPSJ Tohoku Branch SIG Technical Report*, Vol. 2022, January 21, 2023. In Japanese.
+
+### Theses
+
+- **Master's Thesis**\
+  Force Feedback Methods for Improving the Efficiency and Accuracy of Industrial Robot Arm Operation
+
+- **Undergraduate Thesis**\
+  Design and Prototyping of Coordinated Control of IoT Devices in Room-Scale VR
+
+### Other Works
+
+- [Harasho Falconer (ハラショーな鷹匠)](https://ivrc.net/archive/ハラショーな鷹匠2023/)\
+  王 宇卉, 池田 徹志, **Manato Abe**, 板倉 晃平, 大岡 凌, and 滕 宇軒\
+  IVRC 2023.
+
+- [BugSOK: An App to Keep Insects from Entering Indoors](https://www.tohoku-gakuin.ac.jp/info/top/211223-2.html)\
+  Team Kimi Mamoru-kun: **Manato Abe**, 忌部 湧馬, 工藤 智博, 鈴木 晴稀, and 針生 有都\
+  Idea Award, 9th Student Smartphone App Contest, 2021.
+
+## CV {#cv}
+
+### Education
+
+- **April 2025 – March 2028 (expected)**\
+  Doctoral Program, Department of System Information Sciences, Graduate School of Information Sciences, Tohoku University
+- **April 2023 – March 2025**\
+  Master's Program, Department of System Information Sciences, Graduate School of Information Sciences, Tohoku University
+- **March 2019 – March 2023**\
+  Undergraduate studies, Department of Information Science, Faculty of Liberal Arts, Tohoku Gakuin University
+
+### Teaching Experience
+
+- **Teaching Fellow (TF) | Spring and Fall, 2025 and 2026**\
+  Multicultural Communication / Global Communication through AI and XR
+- **Teaching Assistant (TA) | Spring and Fall, 2024**\
+  Multicultural Communication / Global Communication through AI and XR
+- **Teaching Assistant (TA) | Fall 2023**\
+  Student Laboratory A (Signal Sampling)
+
+### Other Academic Activities
+
+- **Student Volunteer (SV)** | [ACM VRST 2026](https://vrst.acm.org/vrst2026/)
+- **Participant** | [UBISS 2025](https://ubicomp.oulu.fi/ubiss2025)\
+  [Workshop C: Rapid Prototyping for XR: Creating XR Applications at the Speed of Thought](https://ubicomp.oulu.fi/ubiss2025/workshops-instructors#WC)
+- **Student Committee Member** | [CHI 2025 Symposium](https://sigchi.jp/symposium/chi2025_symposium/)
+
+## Awards / Certifications {#honors-and-awards}
+
+### Honors and Awards {#awards}
+
+- Best Student Volunteer, ACM VRST 2026
+- Outstanding Thesis Award, Tohoku Gakuin University
+- Academic honors, Tohoku Gakuin University (2019 and 2021 academic years)
+
+### Certifications {#certifications}
+
+- IT Passport Examination
+- Fundamental Information Technology Engineer Examination
+- Applied Information Technology Engineer Examination
+
+## Contact {#contact}
+
+[abe.manato.p3@dc.tohoku.ac.jp ↗](mailto:abe.manato.p3@dc.tohoku.ac.jp)
+
+[↑ Back to top](#about)

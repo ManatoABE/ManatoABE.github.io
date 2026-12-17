@@ -9,37 +9,37 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "ホーム",
+    "title": "阿部 真成斗 Manato Abe",
     "section": "",
-    "text": "Ph.D. Student | Tohoku University\nResearch Institute of Electrical Communication, Tohoku University\nインタラクティブコンテンツ研究室\nHuman-Computer Interaction · Extended Reality · Human-Robot Interaction\n\n\nabe.manato.p3@dc.tohoku.ac.jp"
+    "text": "Manato Abe.\nプロフィール研究業績経歴受賞歴 / 資格連絡先\nEN ↗"
+  },
+  {
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "阿部 真成斗 Manato Abe",
+    "section": "研究",
+    "text": "研究\n\n\nヒューマンコンピュータインタラクション（HCI）\nバーチャルリアリティ（VR）・拡張現実（AR）\nヒューマンロボットインタラクション（HRI）\n3Dユーザインタフェース\n触覚フィードバック\n\n\n\n\n\n\n\nRobot manipulation\n\n\n\nロボット操作における力覚情報のフィードバック\nロボットアームに加わる力を視覚と触覚で伝え、精密な操作を支援します。\n力情報フィードバック ↗\n\n\n\n\n\n\n3D manipulation\n\n\n\nVR空間での精密な3D操作\n仮想空間で3Dオブジェクトを直感的かつ正確に操作する手法を研究しています。\nSnapSteer ↗\n\n\n\n\n\n\nVR education\n\n\n\n国際交流教育のためのVR\n国際交流授業で使う、インタラクティブなVRワールドの制作を支援します。\nMWCP ↗ · MWCP+ ↗ · 行動ログ取得 ↗"
+  },
+  {
+    "objectID": "index.html#publications",
+    "href": "index.html#publications",
+    "title": "阿部 真成斗 Manato Abe",
+    "section": "業績",
+    "text": "業績\n\nJournal Papers (Peer-reviewed)\n\nSupporting robot-arm-based peg-in-hole task using visual/haptic feedback of force applied to an end effector\nManato Abe, Kazuyuki Fujita, Shota Morozumi, Kazuki Takashima, and Yoshifumi Kitamura\nFrontiers in Virtual Reality, Vol. 7, Article 1808161, 2026.\n\n\n\nInternational Conference（Peer-reviewed）\n\nCinemaWorld: Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation\nKeiichi Ihara, DaeHo Lee, Manato Abe, Hye-Young Jo, and Ryo Suzuki\nACM Symposium on User Interface Software and Technology (UIST 2026), 2026.\nMWCP+: A World Creation Support Tool for Virtual Exchange Education\nManato Abe, Masako Hayashi, and Yoshifumi Kitamura\nACM Symposium on Virtual Reality Software and Technology (VRST 2026), 2026. Poster.\nObjective Evaluation Metrics from Behavioral Logs in Metaverse-Based International Virtual Exchange: Total Movement Distance and Learners’ Self-Reported Intercultural Understanding\nManato Abe, Masako Hayashi, and Yoshifumi Kitamura\nInternational Conference on Computers in Education (ICCE 2025), 2025. Poster.\nSnapSteer: A Bimanual 3D Manipulation Interface with Limitable Motion Degrees of Freedom\nYujian Fang, Manato Abe, Kazuyuki Fujita, and Yoshifumi Kitamura\nACM Symposium on Virtual Reality Software and Technology (VRST 2025), Article 32, 2025.\nThe Benefits and Impact of Introducing a Metaverse World Creation Package in International Virtual Exchange\nMasako Hayashi, Manato Abe, and Hirokazu Hayama\nInternational Conference of the Immersive Learning Research Network (iLRN 2025), pp. 186–197, 2025. Short Paper.\n\n\n\nDomestic Conference Papers\n\nルームスケール VR における IoT 機器の協調制御機能の設計と試作\n阿部 真成斗，高橋 秀幸\n情報処理学会東北支部研究報告，Vol. 2022，2023年1月21日．\n\n\n\nTheses\n\nMaster’s Thesis\nForce Feedback Methods for Improving the Efficiency and Accuracy of Industrial Robot Arm Operation\nUndergraduate Thesis\nDesign and Prototyping of Coordinated Control of IoT Devices in Room-Scale VR\n\n\n\nOther Works\n\nハラショーな鷹匠\n王 宇卉，池田 徹志，阿部 真成斗，板倉 晃平，大岡 凌，滕 宇軒\nIVRC 2023．\n虫侵入未然防止アプリ ～BugSOK～\nチーム「公守（きみ まもる）くん」：阿部 真成斗，忌部 湧馬，工藤 智博，鈴木 晴稀，針生 有都\n第9回学生スマートフォンアプリコンテスト，アイディア賞，2021年．"
+  },
+  {
+    "objectID": "index.html#cv",
+    "href": "index.html#cv",
+    "title": "阿部 真成斗 Manato Abe",
+    "section": "経歴",
+    "text": "経歴\n\nEducation\n\n2025年4月 – 2028年3月（修了見込み）\n東北大学大学院 情報科学研究科 システム情報科学専攻 博士課程後期\n2023年4月 – 2025年3月\n東北大学大学院 情報科学研究科 システム情報科学専攻 博士課程前期（修了）\n2019年3月 – 2023年3月\n東北学院大学 教養学部 情報科学科（卒業）\n\n\n\nTeaching Experience\n\nTeaching Fellow（TF）｜2025・2026年度 前期・後期\n多文化間コミュニケーション／AI・XRで拓くグローバル・コミュニケーション\nTeaching Assistant（TA）｜2024年度 前期・後期\n多文化間コミュニケーション／AI・XRで拓くグローバル・コミュニケーション\nTeaching Assistant（TA）｜2023年度 後期\n学生実験A（信号サンプリング）\n\n\n\nOther Academic Activities\n\nStudent Volunteer（SV）｜ACM VRST 2026\nParticipant｜UBISS 2025\nWorkshop C: Rapid Prototyping for XR: Creating XR Applications at the Speed of Thought\n学生委員｜CHI 2025 シンポジウム"
   },
   {
     "objectID": "index.html#contact",
     "href": "index.html#contact",
-    "title": "ホーム",
-    "section": "",
-    "text": "abe.manato.p3@dc.tohoku.ac.jp"
-  },
-  {
-    "objectID": "index.html#自己紹介",
-    "href": "index.html#自己紹介",
-    "title": "ホーム",
-    "section": "自己紹介",
-    "text": "自己紹介\n東北大学の博士課程に在籍しています．\nヒューマンコンピュータインタラクション（HCI），XR，ヒューマンロボットインタラクション（HRI）を中心に研究しています．\n特に，仮想環境やロボット操作における，直感的かつ精密な操作を支援するユーザインタフェースに関心があります．"
-  },
-  {
-    "objectID": "index.html#研究分野",
-    "href": "index.html#研究分野",
-    "title": "ホーム",
-    "section": "研究分野",
-    "text": "研究分野\n\nヒューマンコンピュータインタラクション（HCI）\nバーチャルリアリティ（VR）・拡張現実（AR）\nヒューマンロボットインタラクション（HRI）\n3Dユーザインタフェース\n触覚フィードバック"
-  },
-  {
-    "objectID": "index.html#selected-research",
-    "href": "index.html#selected-research",
-    "title": "ホーム",
-    "section": "Selected Research",
-    "text": "Selected Research\n\n\n\n\nVisual and Haptic Feedback for Robot Manipulation\nSupporting precise robot-arm manipulation through force-based visual and haptic feedback.\nPaper\n\n\n\n\n\nPrecise 3D Manipulation in VR\nExploring interaction techniques for accurate and intuitive 3D object manipulation.\n\n\n\n\n\nVR for Education\nSupporting interactive VR world creation for international virtual exchange education.\nPaper"
+    "title": "阿部 真成斗 Manato Abe",
+    "section": "連絡先",
+    "text": "連絡先\nabe.manato.p3@dc.tohoku.ac.jp ↗\n↑ トップへ"
   },
   {
     "objectID": "en/publications.html",
@@ -177,37 +177,37 @@
   {
     "objectID": "en/index.html",
     "href": "en/index.html",
-    "title": "Home",
+    "title": "Manato Abe 阿部 真成斗",
     "section": "",
-    "text": "Ph.D. Student | Tohoku University\nResearch Institute of Electrical Communication, Tohoku University\nInteractive Content Design Lab\nHuman-Computer Interaction · Extended Reality · Human-Robot Interaction\n\n\nabe.manato.p3@dc.tohoku.ac.jp"
+    "text": "Manato Abe.\nAboutResearchPublicationsCVAwards / CertificationsContact\n日本語 ↗"
+  },
+  {
+    "objectID": "en/index.html#research",
+    "href": "en/index.html#research",
+    "title": "Manato Abe 阿部 真成斗",
+    "section": "Research",
+    "text": "Research\n\n\nHuman-Computer Interaction (HCI)\nVirtual Reality (VR) / Augmented Reality (AR)\nHuman-Robot Interaction (HRI)\n3D User Interfaces\nHaptic Feedback\n\n\n\n\n\n\n\nRobot manipulation\n\n\n\nForce Feedback Methods for Robot Manipulation\nSupporting precise robot-arm manipulation through force-based visual and haptic feedback.\nForce Feedback ↗\n\n\n\n\n\n\n3D manipulation\n\n\n\nPrecise 3D Manipulation in VR\nExploring interaction techniques for accurate and intuitive 3D object manipulation.\nSnapSteer ↗\n\n\n\n\n\n\nVR education\n\n\n\nVR for Education\nSupporting interactive VR world creation for international virtual exchange education.\nMWCP ↗ · MWCP+ ↗ · Behavioral Logging ↗\n\n\n\n:::"
+  },
+  {
+    "objectID": "en/index.html#publications",
+    "href": "en/index.html#publications",
+    "title": "Manato Abe 阿部 真成斗",
+    "section": "Publications",
+    "text": "Publications\n\nJournal Papers (Peer-reviewed)\n\nSupporting robot-arm-based peg-in-hole task using visual/haptic feedback of force applied to an end effector\nManato Abe, Kazuyuki Fujita, Shota Morozumi, Kazuki Takashima, and Yoshifumi Kitamura\nFrontiers in Virtual Reality, Vol. 7, Article 1808161, 2026.\n\n\n\nInternational Conference (Peer-reviewed)\n\nCinemaWorld: Generative Augmented Reality with LLMs and 3D Scene Generation for Movie Augmentation\nKeiichi Ihara, DaeHo Lee, Manato Abe, Hye-Young Jo, and Ryo Suzuki\nACM Symposium on User Interface Software and Technology (UIST 2026), 2026.\nMWCP+: A World Creation Support Tool for Virtual Exchange Education\nManato Abe, Masako Hayashi, and Yoshifumi Kitamura\nACM Symposium on Virtual Reality Software and Technology (VRST 2026), 2026. Poster.\nObjective Evaluation Metrics from Behavioral Logs in Metaverse-Based International Virtual Exchange: Total Movement Distance and Learners’ Self-Reported Intercultural Understanding\nManato Abe, Masako Hayashi, and Yoshifumi Kitamura\nInternational Conference on Computers in Education (ICCE 2025), 2025. Poster.\nSnapSteer: A Bimanual 3D Manipulation Interface with Limitable Motion Degrees of Freedom\nYujian Fang, Manato Abe, Kazuyuki Fujita, and Yoshifumi Kitamura\nACM Symposium on Virtual Reality Software and Technology (VRST 2025), Article 32, 2025.\nThe Benefits and Impact of Introducing a Metaverse World Creation Package in International Virtual Exchange\nMasako Hayashi, Manato Abe, and Hirokazu Hayama\nInternational Conference of the Immersive Learning Research Network (iLRN 2025), pp. 186–197, 2025. Short Paper.\n\n\n\nDomestic Conference Papers\n\nDesign and Development of Coordinated Control Function using IoT Devices for Room Scale VR\nManato Abe and Hideyuki Takahashi\nIPSJ Tohoku Branch SIG Technical Report, Vol. 2022, January 21, 2023. In Japanese.\n\n\n\nTheses\n\nMaster’s Thesis\nForce Feedback Methods for Improving the Efficiency and Accuracy of Industrial Robot Arm Operation\nUndergraduate Thesis\nDesign and Prototyping of Coordinated Control of IoT Devices in Room-Scale VR\n\n\n\nOther Works\n\nHarasho Falconer (ハラショーな鷹匠)\n王 宇卉, 池田 徹志, Manato Abe, 板倉 晃平, 大岡 凌, and 滕 宇軒\nIVRC 2023.\nBugSOK: An App to Keep Insects from Entering Indoors\nTeam Kimi Mamoru-kun: Manato Abe, 忌部 湧馬, 工藤 智博, 鈴木 晴稀, and 針生 有都\nIdea Award, 9th Student Smartphone App Contest, 2021."
+  },
+  {
+    "objectID": "en/index.html#cv",
+    "href": "en/index.html#cv",
+    "title": "Manato Abe 阿部 真成斗",
+    "section": "CV",
+    "text": "CV\n\nEducation\n\nApril 2025 – March 2028 (expected)\nDoctoral Program, Department of System Information Sciences, Graduate School of Information Sciences, Tohoku University\nApril 2023 – March 2025\nMaster’s Program, Department of System Information Sciences, Graduate School of Information Sciences, Tohoku University\nMarch 2019 – March 2023\nUndergraduate studies, Department of Information Science, Faculty of Liberal Arts, Tohoku Gakuin University\n\n\n\nTeaching Experience\n\nTeaching Fellow (TF) | Spring and Fall, 2025 and 2026\nMulticultural Communication / Global Communication through AI and XR\nTeaching Assistant (TA) | Spring and Fall, 2024\nMulticultural Communication / Global Communication through AI and XR\nTeaching Assistant (TA) | Fall 2023\nStudent Laboratory A (Signal Sampling)\n\n\n\nOther Academic Activities\n\nStudent Volunteer (SV) | ACM VRST 2026\nParticipant | UBISS 2025\nWorkshop C: Rapid Prototyping for XR: Creating XR Applications at the Speed of Thought\nStudent Committee Member | CHI 2025 Symposium"
   },
   {
     "objectID": "en/index.html#contact",
     "href": "en/index.html#contact",
-    "title": "Home",
-    "section": "",
-    "text": "abe.manato.p3@dc.tohoku.ac.jp"
-  },
-  {
-    "objectID": "en/index.html#about-me",
-    "href": "en/index.html#about-me",
-    "title": "Home",
-    "section": "About Me",
-    "text": "About Me\nI am a Ph.D. student at Tohoku University, Japan.\nMy research focuses on Human-Computer Interaction (HCI), Extended Reality (XR), and Human-Robot Interaction (HRI).\nI am particularly interested in developing intuitive interfaces that support precise manipulation tasks in virtual and robotic environments."
-  },
-  {
-    "objectID": "en/index.html#research-interests",
-    "href": "en/index.html#research-interests",
-    "title": "Home",
-    "section": "Research Interests",
-    "text": "Research Interests\n\nHuman-Computer Interaction (HCI)\nVirtual Reality (VR) / Augmented Reality (AR)\nHuman-Robot Interaction (HRI)\n3D User Interfaces\nHaptic Feedback"
-  },
-  {
-    "objectID": "en/index.html#selected-research",
-    "href": "en/index.html#selected-research",
-    "title": "Home",
-    "section": "Selected Research",
-    "text": "Selected Research\n\n\n\n\nVisual and Haptic Feedback for Robot Manipulation\nSupporting precise robot-arm manipulation through force-based visual and haptic feedback.\nPaper\n\n\n\n\n\nPrecise 3D Manipulation in VR\nExploring interaction techniques for accurate and intuitive 3D object manipulation.\n\n\n\n\n\nVR for Education\nSupporting interactive VR world creation for international virtual exchange education.\nPaper"
+    "title": "Manato Abe 阿部 真成斗",
+    "section": "Contact",
+    "text": "Contact\nabe.manato.p3@dc.tohoku.ac.jp ↗\n↑ Back to top"
   },
   {
     "objectID": "en/research.html",
@@ -257,5 +257,33 @@
     "title": "業績",
     "section": "Other Works",
     "text": "Other Works\n\nハラショーな鷹匠\n王 宇卉，池田 徹志，阿部 真成斗，板倉 晃平，大岡 凌，滕 宇軒\nIVRC 2023．\n虫侵入未然防止アプリ ～BugSOK～\nチーム「公守（きみ まもる）くん」：阿部 真成斗，忌部 湧馬，工藤 智博，鈴木 晴稀，針生 有都\n第9回学生スマートフォンアプリコンテスト，アイディア賞，2021年．"
+  },
+  {
+    "objectID": "index.html#honors-and-awards",
+    "href": "index.html#honors-and-awards",
+    "title": "阿部 真成斗 Manato Abe",
+    "section": "受賞歴 / 資格",
+    "text": "受賞歴 / 資格\n\n受賞歴\n\nACM VRST 2026 Best Student Volunteer\n東北学院大学 優秀論文賞\n東北学院大学 優等生（2019年度、2021年度）\n\n\n\n資格\n\nITパスポート\n基本情報技術者試験\n応用情報技術者試験"
+  },
+  {
+    "objectID": "index.html#certifications",
+    "href": "index.html#certifications",
+    "title": "阿部 真成斗 Manato Abe",
+    "section": "資格",
+    "text": "資格\n\nITパスポート\n基本情報技術者試験\n応用情報技術者試験"
+  },
+  {
+    "objectID": "en/index.html#honors-and-awards",
+    "href": "en/index.html#honors-and-awards",
+    "title": "Manato Abe 阿部 真成斗",
+    "section": "Awards / Certifications",
+    "text": "Awards / Certifications\n\nHonors and Awards\n\nBest Student Volunteer, ACM VRST 2026\nOutstanding Thesis Award, Tohoku Gakuin University\nAcademic honors, Tohoku Gakuin University (2019 and 2021 academic years)\n\n\n\nCertifications\n\nIT Passport Examination\nFundamental Information Technology Engineer Examination\nApplied Information Technology Engineer Examination"
+  },
+  {
+    "objectID": "en/index.html#certifications",
+    "href": "en/index.html#certifications",
+    "title": "Manato Abe 阿部 真成斗",
+    "section": "Certifications",
+    "text": "Certifications\n\nIT Passport Examination\nFundamental Information Technology Engineer Examination\nApplied Information Technology Engineer Examination"
   }
 ]
